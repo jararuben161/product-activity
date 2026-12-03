@@ -1,0 +1,15 @@
+metrica,valor
+filas_raw,8782.0
+duplicados_removidos,172.0
+filas_core,8507.0
+filas_quarantine,103.0
+pct_quarantine,1.2
+pct_mismatch_days_since_signup,51.1
+usuarios_unicos,1994.0
+votos_promedio_por_fila,6.909
+votos_promedio_por_usuario,6.898
+posts_promedio_por_usuario,4.27
+pct_posts_top_1pct,5.8
+pct_votos_top_1pct,6.18
+pct_posts_top_10pct,32.14
+pct_votos_top_10pct,33.83
